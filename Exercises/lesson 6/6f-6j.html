@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6a-6j</title>
+</head>
+<body>
+  <script>
+    let result = '';
+    let guess='tails';
+    let randomNumber = Math.random();
+    if (randomNumber>=1/2){
+      result = 'heads';
+    } else {
+      result = 'tails'
+    }
+console.log(result)
+    if(guess===result){
+      console.log("you win")
+    } else {
+      console.log("you lost")
+    }
+  </script>
+</body>
+</html>
